@@ -1,0 +1,12 @@
+[
+  { "name": "Rahim", "marks": { "physics": 85, "math": 92 } },
+  { "name": "Karim", "marks": { "physics": 78, "math": 88 } },
+  { "name": "Sakib", "marks": { "physics": 90, "math": 95 } },
+  { "name": "Nadim", "marks": { "physics": 72, "math": 80 } },
+  { "name": "Jannat", "marks": { "physics": 89, "math": 91 } },
+  { "name": "Ayesha", "marks": { "physics": 94, "math": 97 } },
+  { "name": "Tanvir", "marks": { "physics": 68, "math": 75 } },
+  { "name": "Mim", "marks": { "physics": 82, "math": 86 } },
+  { "name": "Rafi", "marks": { "physics": 76, "math": 84 } },
+  { "name": "Nusrat", "marks": { "physics": 91, "math": 93 } }
+]

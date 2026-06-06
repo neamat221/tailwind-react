@@ -1,13 +1,24 @@
 import "./App.css";
-import DaiUi from "./component/DaiUi/DaiUi";
 import Nav from "./component/Nav/Nav";
+import PriceCard from "./component/priceCard/PriceCard";
+import Result from "./component/result/Result";
+import PositiveAndNegativeBarChart from "./component/PositiveAndNegativeBarChart/PositiveAndNegativeBarChart";
+import Mark from "./component/mark/Mark";
+import OverviewDemo from "./component/OverviewDemo/OverviewDemo";
+import Appp from "./component/Appp/Appp";
+
+const markPromise = fetch("/mark.json").then((r) => r.json());
 
 function App() {
   return (
     <>
-      {/* <h1 className="text-3xl font-bold underline">Get started</h1> */}
-      <Nav></Nav>
-      <DaiUi></DaiUi>
+      <Nav />
+      <OverviewDemo />
+      <PriceCard />
+      <Result />
+      <PositiveAndNegativeBarChart />
+      <Mark markPromise={markPromise} />
+      <Appp />
     </>
   );
 }

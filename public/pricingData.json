@@ -1,0 +1,98 @@
+
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 999,
+    "duration": "Monthly",
+    "features": [
+      "Unlimited Gym Access",
+      "Locker Facility",
+      "Cardio Equipment Access",
+      "Strength Training Area",
+      "Free WiFi",
+      "Changing Room",
+      "Water Station",
+      "Basic Fitness Assessment",
+      "Workout Tracking App Access",
+      "Member Support"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 1999,
+    "duration": "Monthly",
+    "features": [
+      "Everything in Basic",
+      "Personal Trainer (4 Sessions)",
+      "Custom Workout Plan",
+      "Diet Consultation",
+      "Body Composition Analysis",
+      "Group Fitness Classes",
+      "Yoga Classes",
+      "Zumba Classes",
+      "Progress Tracking",
+      "Priority Booking"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 3499,
+    "duration": "Monthly",
+    "features": [
+      "Everything in Standard",
+      "Unlimited Trainer Support",
+      "Weekly Progress Reviews",
+      "Advanced Diet Planning",
+      "HIIT Classes",
+      "CrossFit Training",
+      "Steam Room Access",
+      "Sauna Access",
+      "Massage Chair Access",
+      "Premium Locker"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Elite Plan",
+    "price": 4999,
+    "duration": "Monthly",
+    "features": [
+      "Everything in Premium",
+      "1-on-1 Personal Coaching",
+      "24/7 Gym Access",
+      "VIP Lounge Access",
+      "Supplement Consultation",
+      "Sports Performance Training",
+      "Recovery Sessions",
+      "Injury Prevention Guidance",
+      "Priority Customer Support",
+      "Guest Passes (2 Per Month)"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Annual Membership",
+    "price": 39999,
+    "duration": "Yearly",
+    "features": [
+      "12 Months Membership",
+      "2 Months Free",
+      "Unlimited Gym Access",
+      "Unlimited Group Classes",
+      "Personal Trainer Sessions",
+      "Custom Nutrition Plan",
+      "Monthly Fitness Assessment",
+      "Exclusive Workshops",
+      "Free Gym Merchandise",
+      "Member-Only Events",
+      "VIP Support",
+      "Discount on Supplements",
+      "Discount on Fitness Products",
+      "Family Membership Offers",
+      "Priority Access to New Programs"
+    ]
+  }
+]

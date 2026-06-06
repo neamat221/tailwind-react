@@ -1,5 +1,6 @@
-import React from "react";
-import Link from "./link";
+import React, { useState } from "react";
+import Link from "./Link";
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   {
@@ -29,30 +30,33 @@ const navLinks = [
   },
 ];
 
-// export default navLinks;
 const Nav = () => {
+  const [open, setOpen] = useState(false);
+  const links = navLinks.map((rout) => <Link key={rout.id} rout={rout} />);
+
   return (
-    <nav>
-      {/* First navi */}
-      <ul className="flex justify-between p-6 bg-amber-300">
-        {navLinks.map((rout) => (
-          <Link key={rout.id} rout={rout} />
-        ))}
-      </ul>
+    <nav className="relative p-6 text-lg font-bold">
+      <div className="flex items-center justify-between">
+        <div className="flex items-center">
+          <button
+            className="md:hidden mr-3"
+            onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
+          >
+            {open ? <X /> : <Menu />}
+          </button>
 
-      {/* seceond */}
+          <h3 className="ml-1">My NavBar</h3>
+        </div>
 
-      {/* <ul className="flex justify-between p-8 bg-amber-400">
-        <li>
-          <a href="">Home</a>
-        </li>
-        <li>
-          <a href="/about">About</a>
-        </li>
-        <li>
-          <a href="/blog">Blog</a>
-        </li>
-      </ul> */}
+        {/* Desktop links */}
+        <ul className="hidden md:flex gap-4">{links}</ul>
+
+        <button className="hidden md:inline-block">sign in</button>
+      </div>
+
+      {/* Mobile menu (shown when open) */}
+      {open && <ul className="flex flex-col gap-2 mt-4 md:hidden">{links}</ul>}
     </nav>
   );
 };
